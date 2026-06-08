@@ -28,7 +28,7 @@ test('Update Settings', async ({ page }) => {
 
     // Verify updated name on Homepage
     await settings.verifyUpdatedName('Shivani');
+    await settings.openSettings();
     await settings.openBilling();
 
-    await page.pause();
 });
