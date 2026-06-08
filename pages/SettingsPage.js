@@ -12,6 +12,7 @@ class SettingsPage {
         this.Dropdown = page.locator("//img[contains(@class,'transition-transform duration-300 ease-in-out')]");
         this.advertisingOption = page.locator("//p[normalize-space()='Advertising']")
         this.billingTab = page.locator('button:has-text("Billing")');
+        this.upgradePlanButton = page.getByRole('button', { name: 'Upgrade Plan' }).first()
     }
 
     async openSettings() {
@@ -41,6 +42,10 @@ class SettingsPage {
     async openBilling() {
     await this.billingTab.click();
 }
+async clickUpgradePlan() {
+    await this.upgradePlanButton.click();
+}
+
 
 }
 
